@@ -1,7 +1,7 @@
 **Trimgle ( it_IT )**
 * [Home](https://github.com/LeonardoCiaccio/Trimgle/wiki)
     + **Come funziona**
-        + [Aggiungere un monitoraggio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina)
+        + [Nuova attività](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina)
         + [Modifica delle opzioni](https://github.com/LeonardoCiaccio/Trimgle/wiki/Modificare-le-opzioni)
         + [Webhook](https://github.com/LeonardoCiaccio/Trimgle/wiki/Webhook)
         + [Notifiche](https://github.com/LeonardoCiaccio/Trimgle/wiki/Notifiche)
