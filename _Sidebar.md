@@ -1,6 +1,6 @@
-**Trimgle ( it_IT )**
+**TRIMGLE ( it_IT )**
 * [Home](https://github.com/LeonardoCiaccio/Trimgle/wiki)
-    + **Come funziona**
+    + Come funziona
         + [Nuova attività](https://github.com/LeonardoCiaccio/Trimgle/wiki/Nuova-attivit%C3%A0)
         + [Modifica delle opzioni](https://github.com/LeonardoCiaccio/Trimgle/wiki/Modifica-delle-opzioni)
         + [Webhook](https://github.com/LeonardoCiaccio/Trimgle/wiki/Webhook)
