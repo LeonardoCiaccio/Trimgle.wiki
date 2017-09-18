@@ -1,2 +1,2 @@
 **Trimgle ( it_IT )**
-* [Descrizione](https://github.com/LeonardoCiaccio/Trimgle/wiki)
+* [Home](https://github.com/LeonardoCiaccio/Trimgle/wiki)
