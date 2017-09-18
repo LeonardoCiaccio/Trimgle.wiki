@@ -1,6 +1,6 @@
 **Questo progetto prevede una tabella di marcia ben definita** :
 
-* Lancio sui webstore dei moderni browser ( _attualmente in opera_ )
+* Lancio sui webstore dei moderni browser ( _in corso ..._ )
 * Raccogliere i feedback
 * Realizzare una struttura cloud per la sincronizzazione
 * Sviluppare un'applicazione mobile
