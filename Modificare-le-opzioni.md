@@ -1,0 +1,1 @@
+Dopo aver [aggiunto un monitoraggio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina)
