@@ -3,4 +3,4 @@
 ![Source](https://i.imgur.com/D14xudd.png)
 
 * **Posso monitorare un documento json ?**
-    + Certo, quando scegli il comando seleziona **JSON** Trimgle adatterà la pagina al servizio di monitoraggio
+    + Certo, quando scegli il comando seleziona **JSON** , Trimgle adatterà la pagina al servizio di monitoraggio
