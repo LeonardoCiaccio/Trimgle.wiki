@@ -1,7 +1,7 @@
 **Trimgle ( it_IT )**
 * [Home](https://github.com/LeonardoCiaccio/Trimgle/wiki)
     + **Come funziona**
-        + [Aggiunta di una pagina](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina)
+        + [Aggiungere un monitoraggio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina)
 * [RoadMap](https://github.com/LeonardoCiaccio/Trimgle/wiki/RoadMap)
 * [ChangeLog](https://github.com/LeonardoCiaccio/Trimgle/wiki/ChangeLog)
 * [Termini di Servizio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Termini-di-Servizio)
