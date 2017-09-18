@@ -2,7 +2,6 @@
 
 Ad ogni interazione effettua un ping alla pagina da monitorare e ne filtra il contenuto in base alle informazioni che ci servono e alle regole che noi abbiamo impostato.
 
-### _Aggiunta di una pagina_
 I comandi per interagire con **Trimgle** risiedono nelle opzioni di pagina, ovvero cliccando con il tasto destro del mouse
 
 ![Opzioni](https://i.imgur.com/NmLrwqC.png)
