@@ -2,4 +2,4 @@
 
 ***
 
-![Opzioni](https://i.imgur.com/BXuPFUr.png)
+![Opzioni](https://i.imgur.com/IUwu7rl.png)
