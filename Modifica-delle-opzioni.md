@@ -1,4 +1,4 @@
-Dopo aver [aggiunto un monitoraggio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Aggiunta-di-una-pagina) ne possiamo modificare alcune informazioni
+Dopo aver aggiunto una [nuova attività](https://github.com/LeonardoCiaccio/Trimgle/wiki/Nuova-attivit%C3%A0) ne possiamo modificare alcune informazioni
 
 ![Opzioni](https://i.imgur.com/jWyeozG.png)
 
