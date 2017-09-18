@@ -2,5 +2,7 @@
 
 Le informazioni vengono suddivise in automatico, la lista dei problemi ha priorità su tutto il resto, a seguire abbiamo la lista delle novità e in fine la schermata home che raccoglie tutti i nostri monitoraggi.
 
+***
+
 ![Aggiornamenti](https://i.imgur.com/85vPVpP.jpg)
 
