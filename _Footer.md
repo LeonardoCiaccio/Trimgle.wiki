@@ -1,1 +1,1 @@
-[Facebook](https://www.facebook.com/Trimgle/) **/** 
+[Contatti](mailto:trimgle@gmail.com) **/** [Facebook](https://www.facebook.com/Trimgle/)
