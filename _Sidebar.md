@@ -5,6 +5,7 @@
         + [Modifica delle opzioni](https://github.com/LeonardoCiaccio/Trimgle/wiki/Modifica-delle-opzioni)
         + [Webhook](https://github.com/LeonardoCiaccio/Trimgle/wiki/Webhook)
         + [Notifiche](https://github.com/LeonardoCiaccio/Trimgle/wiki/Notifiche)
+* [F.A.Q.](https://github.com/LeonardoCiaccio/Trimgle/wiki/F.A.Q.)
 * [RoadMap](https://github.com/LeonardoCiaccio/Trimgle/wiki/RoadMap)
 * [ChangeLog](https://github.com/LeonardoCiaccio/Trimgle/wiki/ChangeLog)
 * [Termini di Servizio](https://github.com/LeonardoCiaccio/Trimgle/wiki/Termini-di-Servizio)
