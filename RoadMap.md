@@ -1,4 +1,4 @@
-**Questo progetto prevede una tabella di marcia ben definita** questa la strutturata :
+**Questo progetto prevede una tabella di marcia ben definita** :
 
 * Lancio sui webstore dei moderni browser ( _attualmente in opera_ )
 * Raccogliere i feedback
