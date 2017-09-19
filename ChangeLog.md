@@ -1,3 +1,6 @@
+### _1.0.1.8_
+Grazie all'intervento di un utente abbiamo risolto un piccolo bug che riguardava la scelta di non ricevere notifiche, di fatto anche se si cliccava sull'icona dell'allarme in alto a destra nella home, Trimgle continuava a fornire le notifiche, risolto
+
 ### _1.0.1.6_
 Risolto un piccolo problema in fase di avvio, la routine che controlla le news ora esegue le operazioni nel modo corretto, intervento che risolve un bug minore
 
