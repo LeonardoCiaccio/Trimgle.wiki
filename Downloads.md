@@ -1,0 +1,1 @@
+**Trimgle** è già disponibile per [Google Chrome](https://chrome.google.com/webstore/detail/trimgle-web-monitor/fkmafgfjkhkkdooapodflknnhmfefljg), FireFox e Opera sono in attesa di moderazione, stay tuned 😉
