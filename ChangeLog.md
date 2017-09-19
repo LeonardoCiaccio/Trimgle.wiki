@@ -1,3 +1,6 @@
+### _1.0.1.9_
+Era scomodo cliccare su un risultato ed ogni volta riaprire la popup, ora quando si fa click su un risultato si apre la nuova tab ma la popup non si chiude
+
 ### _1.0.1.8_
 Grazie all'intervento di un utente abbiamo risolto un piccolo bug che riguardava la scelta di non ricevere notifiche, di fatto anche se si cliccava sull'icona dell'allarme in alto a destra nella home, Trimgle continuava a fornire le notifiche, risolto
 
