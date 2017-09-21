@@ -1,3 +1,6 @@
+### _1.0.2.0_
+Una semplice modifica al file manifest per la compatibilità con FireFox, da questa versione siamo anche su FireFox, enjoy
+
 ### _1.0.1.9_
 Era scomodo cliccare su un risultato ed ogni volta riaprire la popup, ora quando si fa click su un risultato si apre la nuova tab ma la popup non si chiude
 
