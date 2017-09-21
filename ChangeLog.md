@@ -1,3 +1,6 @@
+### _1.0.2.1_
+Altra semplice modifica di compatibilità, questa volta per le notifiche
+
 ### _1.0.2.0_
 Una semplice modifica al file manifest per la compatibilità con FireFox, da questa versione siamo anche su FireFox, enjoy
 
