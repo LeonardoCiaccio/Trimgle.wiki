@@ -1,3 +1,6 @@
+### _1.0.2.4_
+Risolto un problema di sovraccarico dei monitoraggi, se troppi Trimgle si blocca, ora si possono inserire infiniti monitoraggi, grazie ad **Hugo** per la segnalazione e collaborazione
+
 ### _1.0.2.1_
 Altra semplice modifica di compatibilità, questa volta per le notifiche
 
