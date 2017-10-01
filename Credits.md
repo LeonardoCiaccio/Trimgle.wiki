@@ -10,3 +10,4 @@
 * **[Audio alert 1](//soundbible.com/2155-Text-Message-Alert-2.html)**
 * **[Audio alert 2](//soundbible.com/2158-Text-Message-Alert-5.html)**
 * **[Backgound](//pablo.buffer.com/)**
+* **Hugo Kofler** Traduzione Tedesca
