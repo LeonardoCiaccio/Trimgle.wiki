@@ -1,3 +1,6 @@
+### _1.0.2.6_
+Aggiunta la traduzione Tedesca, thank's **Hugo**
+
 ### _1.0.2.5_
 Aggiunta una voce mancante per '_en_' '_expert_', thank's **Hugo**
 
