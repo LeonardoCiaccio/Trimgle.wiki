@@ -1,3 +1,6 @@
+### _1.0.2.5_
+Aggiunta una voce mancante per '_en_' '_expert_', thank's **Hugo**
+
 ### _1.0.2.4_
 Risolto un problema di sovraccarico dei monitoraggi, se troppi Trimgle si blocca, ora si possono inserire infiniti monitoraggi, grazie ad **Hugo** per la segnalazione e collaborazione
 
